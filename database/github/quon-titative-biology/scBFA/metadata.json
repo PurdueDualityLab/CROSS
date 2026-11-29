@@ -1,0 +1,45 @@
+{
+    "parser": "github",
+    "uid": "github/quon-titative-biology/scBFA",
+    "url": "https://github.com/quon-titative-biology/scBFA",
+    "data": {
+        "doi": "10.18129/B9.bioc.scBFA",
+        "name": "scBFA",
+        "url": "https://github.com/quon-titative-biology/scBFA",
+        "full_name": "quon-titative-biology/scBFA",
+        "html_url": "https://github.com/quon-titative-biology/scBFA",
+        "description": "Binary Factor Analysis: a dimensionality reduction tool for noisy, high throughput single cell genomic data",
+        "created_at": "2019-02-09T16:02:06Z",
+        "updated_at": "2026-04-18T22:05:05Z",
+        "clone_url": "https://github.com/quon-titative-biology/scBFA.git",
+        "size": 4613,
+        "stargazers_count": 4,
+        "watchers_count": 4,
+        "language": "R",
+        "open_issues_count": 4,
+        "license": {
+            "key": "other",
+            "name": "Other",
+            "spdx_id": "NOASSERTION",
+            "url": null,
+            "node_id": "MDc6TGljZW5zZTA="
+        },
+        "subscribers_count": 2,
+        "owner": {
+            "html_url": "https://github.com/quon-titative-biology",
+            "avatar_url": "https://avatars.githubusercontent.com/u/47480313?v=4",
+            "login": "quon-titative-biology",
+            "type": "Organization"
+        },
+        "topics": [
+            "human-cell-atlas",
+            "single-cell",
+            "scrna-seq",
+            "scrna-seq-analysis",
+            "single-cell-genomics",
+            "single-cell-atac-seq"
+        ],
+        "timestamp": "2026-11-29 04:08:50.469093",
+        "avatar": "https://avatars.githubusercontent.com/u/47480313?v=4"
+    }
+}
